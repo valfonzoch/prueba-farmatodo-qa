@@ -1,0 +1,21 @@
+{
+  "name": "pruebafarmatodo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report playwright-report",
+    "typecheck": "tsc --noEmit",
+    "test:text-analysis": "playwright test tests/text-analysis.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "typescript": "^7.0.2"
+  }
+}

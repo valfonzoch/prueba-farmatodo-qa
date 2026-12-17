@@ -1,0 +1,40 @@
+# Dependencias instaladas localmente
+node_modules/
+
+# Artefactos generados por Playwright
+test-results/
+playwright-report/
+.playwright-mcp/
+artifacts/
+*.webm
+*.zip
+
+# Evidencia funcional versionable del defecto esperado TC-11
+!test-results/
+test-results/*
+!test-results/wordcounter-WordCounter----6fa5c-*/
+!test-results/wordcounter-WordCounter----6fa5c-*/**
+
+# Configuracion y agentes locales de Codex/IDE
+.agents/
+.codex/
+.github/agents/
+.vscode/mcp.json
+
+# Variables y secretos locales
+.env
+.env.*
+!.env.example
+
+# Cobertura, compilacion y logs
+coverage/
+dist/
+build/
+*.log
+npm-debug.log*
+
+# Documento de la prueba: no es necesario para ejecutar la suite
+*.pdf
+
+# Reporte UX generado para la evaluación de Farmatodo
+/specs/farmatodo-ux-report.md
